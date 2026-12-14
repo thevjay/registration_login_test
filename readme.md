@@ -1,5 +1,18 @@
 # Clone the Git repo `${https://github.com/thevjay/registration_login_test}`
 
+# Start Redis using Docker:
+`
+docker run -d --name rest-redis -p 6379:6379 redis:7
+`
+`
+docker ps
+`
+`
+docker exec -it employee-redis redis-cli ping
+`
+
+
+
 # cd registration_login_test
 
 # Install the dependencies using this command `npm i`
